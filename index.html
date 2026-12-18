@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Cat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<audio id="bg-audio" src="bgm.mp3" autoplay loop muted playsinline></audio>
+
+  <main class="stage" id="stage">
+    <canvas id="ascii" aria-label="Animated ASCII art of a cute cat by a Christmas tree"></canvas>
+    <canvas id="glow" aria-hidden="true"></canvas>
+  </main>
+
+  <p class="hint" id="hint">move your mouse &middot; click the cat for a meow &middot; <kbd>R</kbd> replay</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
